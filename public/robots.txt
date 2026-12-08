@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /bookings
+Disallow: /shipments
+Disallow: /dispatch
+Disallow: /tracking
+Disallow: /customers
+Disallow: /rates
+Disallow: /billing
+Disallow: /reports
+Disallow: /settings
+
+Sitemap: /sitemap.xml
+
